@@ -1,0 +1,5 @@
+BATCH_SIZE = 8
+EPOCHS = 10
+LEARNING_RATE = 1e-4
+MAX_LENGTH = 128
+MODEL_PATH = "checkpoints/chatbot.pth"
